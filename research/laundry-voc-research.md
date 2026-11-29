@@ -1,6 +1,6 @@
 # 세탁 고객 의견 탐색
 
-- 조사자: 김민
+- 조사자: KM
 - 조사일: 2026-11-16 ~ 2026-11-17 (파일 수집 시각 기준)
 - 출처:
   - [네이버 지식iN](https://kin.naver.com/), [네이버 카페](https://section.cafe.naver.com/), [네이버 블로그](https://section.blog.naver.com/), [YouTube](https://www.youtube.com/) — 검색 API 및 댓글 수집 워크플로로 조사. 네이버는 제목·검색 요약, YouTube는 최상위 댓글을 검토.
